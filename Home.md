@@ -1,0 +1,79 @@
+# Guac-a-mole
+
+Welcome to the guac-a-mole wiki!<br>
+Below is a record of our processes and learning throughout the 2 week guac-a-mole project.
+
+#### <a name="week1Monday">Week 1 - Monday</a> 
+### Morning:
+
+We spent the morning generated ideas and narrowing down what game we wanted to create. Everyone's individual learning goals where listed and commonalities noted:
+<br>
+**Interactive** - consideration of the user experience<br>
+**Mobile** - developing for Android<br>
+**Room for learning expansion** - base elements able to be swapped out, e.g computer controlled for machine learning or hard coding for procedural/random generation<br>
+**Room for feature expansion** - the idea can logically be bulked out if desired<br>
+
+The following daily schedule was also decided in order to ensure a good flow of knowledge and communication:
+
+**Timetable:**
+
+| Time          | Designation   | 
+| :-----------: | :------------:| 
+| 10:00         | Standup       | 
+| 12:30 - 13:30 | Lunch break   |   
+| 13:30         | Standup       |    
+| 16:45         | Retrospective | 
+
+### Afternoon check-in & reflection:
+
+By the afternoon we had four solid ideas remaining. Our choice was finalised by weighing up the pros and cons of each idea; considerations such as scalability, originality, achievability. After settling on 'whack-a-mole' we outlined the minimum viable product and modelled what it would look like, noting some stretch features along the way:<br>
+
+| M.V.P          |
+| --- |
+| 1. A mole appears        |
+| 2. You can whack it        |
+| 3. You get points        |
+| 4. You get 3 lives        |
+
+(Possible Add-ons)
+1. Miss(clicking the wrong thing) clicking loses life
+2. Power -ups
+3. Difficulty setting
+4. Store to buy extras
+5. Leaderboards
+6. Scalable difficulty
+7. Mole is AI
+
+We spent the remainder of the time looking into the best tools for the job and landed on the Unity engine which is written in C#. Points to tackle for tomorrow:
+
+1. How do we test our code?
+2. Github collaborations test with Unity
+3. researching CI and CD
+4. User stories / Readme
+
+
+---
+
+#### <a name="week1Tuesday">Week 1 - Tuesday</a> 
+#### Morning:
+
+* Turn project specifications into actionable user stories and add these to the ticketing system
+* Selecting Trello as our task manager and ticketing system
+* Setup the whole project
+
+#### Afternoon:
+
+
+#### Reflections:
+* Investigate CI tools
+* Investigate CD tools
+---
+
+#### Useful links + problem solutions
+
+How to ... :
+* https://example.com
+```c#
+
+
+```
