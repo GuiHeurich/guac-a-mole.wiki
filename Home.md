@@ -97,7 +97,8 @@ We agreed to have a Retro at 4pm.
 #### Useful links + problem solutions
 
 How to ... :
-* https://example.com
+* pause the game in case of game over
+https://docs.unity3d.com/ScriptReference/Time-timeScale.html
 ```c#
 
 
