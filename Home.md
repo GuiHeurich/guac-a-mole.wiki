@@ -84,6 +84,16 @@ Atom or IDE (Visual Studio)
 * Investigate CD tools
 ---
 
+#### <a name="week1Wednesday">Week 1 - Wednesday</a> 
+#### Morning:
+
+We had a quick stand-up to discuss the tasks for the day.
+We agreed that we are running a bit low on time to get an MVP by the end of the day. Although we were advancing on the Unity Test Runner, we decided to park it for the moment and spike the MVP today. We also decided to start by mobbing during the morning. 
+
+We agreed to have a Retro at 4pm. 
+
+---
+
 #### Useful links + problem solutions
 
 How to ... :
