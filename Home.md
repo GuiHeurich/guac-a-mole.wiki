@@ -92,6 +92,19 @@ We agreed that we are running a bit low on time to get an MVP by the end of the 
 
 We agreed to have a Retro at 4pm. 
 
+#### Afternoon check-in:
+
+Decided to keep working on the MVP's remaining user stories by:
+- having a background object that decreases life if clicked;
+- notifies the user with a message if game over;
+
+If time, work on MVP's nice to haves:
+- mole moves up and down;
+- another mole appears;
+
+We also discussed that it's hard to know, sometimes, what Unity is doing under the hood. What kinds/types of functions does it creates when a new sprite is created? What C# is it running?
+Since this is something that other groups are also facing with other technologies, it might be a good idea to discuss this as a cohort. 
+
 ---
 
 #### Useful links + problem solutions
