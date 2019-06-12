@@ -57,12 +57,27 @@ We spent the remainder of the time looking into the best tools for the job and l
 #### <a name="week1Tuesday">Week 1 - Tuesday</a> 
 #### Morning:
 
-* Turn project specifications into actionable user stories and add these to the ticketing system
-* Selecting Trello as our task manager and ticketing system
-* Setup the whole project
+After a quick recap we set out distributed 
+
+Setup the project repo
+add a Readme
+Turn our MVP specifications into User stories
+diagram logic flow, classes, mechanics, screen visuals
+
+led us to the conclusion we needed to gain some familiarity with Unity and it's structure.
+
+how to do tests?
+source control - github collaborations with Unity
+Atom or IDE (Visual Studio)
+
+[Diagram][Diagram2]
+
+* Turn project specifications into actionable user stories 
 
 #### Afternoon:
 
+* Selected Trello as our task manager and added these to the ticketing system
+* Setup the Unity project
 
 #### Reflections:
 * Investigate CI tools
