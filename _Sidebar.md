@@ -5,3 +5,5 @@
 [Tuesday](#week1Tuesday)
 
 [Wednesday](#week1Wednesday)
+
+[Thursday](#week1Thursday)
