@@ -105,6 +105,72 @@ If time, work on MVP's nice to haves:
 We also discussed that it's hard to know, sometimes, what Unity is doing under the hood. What kinds/types of functions does it creates when a new sprite is created? What C# is it running?
 Since this is something that other groups are also facing with other technologies, it might be a good idea to discuss this as a cohort. 
 
+#### Retro
+
+😄 MVP!!!, and extras: mole respawns
+😄 Teamwork: stand-ups and check-ins; good communication
+😄 Mobbing
+😄 Increased familiarity with Unity and C#
+
+😢 Unity bugs
+😢 Unity re-start project problems
+
+❓ Testing with Unity Test Runner
+❓ Unity under the roof: what C# does it create by itself for each sprite, scene, etc?
+
+---
+#### <a name="week1Thursday">Week 1 - Thursday</a> 
+
+#### Stand-up
+
+We are ready to give tickets. We need to estimate things on Trello. 
+
+##### Long-term plan(i.e. until Wednesday afternoon):
+
+- What do we want as our final product?
+
+MOLES
+1. Multiple moles
+2. Mole moves
+3. Moles pop-up randomly
+
+EFFECTS
+1. Sound
+2. Better(ish) graphics (lives are hearts not red squares)
+
+GAME PLAY
+1. User can play again after Game Over
+
+##### Breaking the Long-Term Plan into 2-day Sprints
+
+First Sprint(Today and Tomorrow):
+
+Work on best practices
+1. Run at least one comprehensive unit test
+2. Decide on and make CI work
+3. Deploy once
+
+Work on the moles
+1. Mole moves
+2. Multiple mole moves
+
+Second Sprint (Monday and Tuesday - Week 2)
+1. Sound effect
+2. Replay
+3. Randomness
+
+Third Sprint (Wednesday)
+1. graphics
+
+#### Afternoon Check-in
+Status of current Sprint:
+- Mole teleports but doesn't do it smoothly
+- Unit test passing
+
+Todo today:
+- Get mole to move smoothly
+- Decide and implement CI platform
+
 ---
 
 #### Useful links + problem solutions
