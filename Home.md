@@ -172,7 +172,23 @@ Todo today:
 - Decide and implement CI platform
 
 ---
+#### <a name="week1Friday">Week 1 - Friday</a> 
 
+#### Afternoon Check-in
+
+- No new tests yet, but getting there with C#
+(We need to write more tests; CI still parked)
+- Added features in the morning:
+1. Multiple moles
+2. Spawning time
+3. Exported as a package, but app not running on my phone
+-- Need to see how to properly export from unity
+-- Make it work on the simulator --> android studio
+- If deploy goes well, then we should start working on the re-play (play again feature)
+
+
+
+---
 #### Useful links + problem solutions
 
 ### How to ... :
