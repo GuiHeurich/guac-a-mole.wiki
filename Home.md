@@ -268,6 +268,11 @@ Discussed the day and how/if we should implement Travis CI.
 
 * Why original version of pause button didnt work
 
+## <a name="week2Tuesday">Week 2 - Tuesday</a> 
+
+
+
+
 
 
 
