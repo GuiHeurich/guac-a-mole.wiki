@@ -219,3 +219,54 @@ Sprite layers and order have no effect on the physical presence of an object!
 
 
 ```
+
+## <a name="week2Monday">Week 2 - Monday</a> 
+
+### Morning Standup:
+
+Discussed what needed to be done for the day which ended up being:
+
+* Look into how to use CI with Unity (Travis CI)
+* Look into adding Difficulty (game gets harder as time passes)
+  * Speed
+  * Randomness
+* Solve bugs
+  * Holding "Play Again" would make you loose a life
+  * Mole death sound would only play on respawn
+* Release version 0.3 + rename to **Guac-a-mole**
+
+
+### Midday Checkin:
+
+Talked about todays progress and what we need to do.
+
+* New graphics merged
+* Sound ready to merge
+*Travis CI not working (still researching + trying to implement)
+* Started work on pause button
+
+**TO DO:**
+* Fix bugs
+* Update wiki + readme
+
+### Retro:
+
+Discussed the day and how/if we should implement Travis CI.
+
+** What went well **
+*Pause button working
+*Fixed loosing life on clicking 'Play Again' bug
+*Merged sound + graphics branches
+
+**In progress**
+*Working on sound bug
+*Working on implementing Travis CI + looking at other forms of CI\
+
+**Look into**
+*Why original version of pause button didnt work
+
+
+
+
+
+
