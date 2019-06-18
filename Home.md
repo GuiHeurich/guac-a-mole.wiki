@@ -253,17 +253,20 @@ Talked about todays progress and what we need to do.
 
 Discussed the day and how/if we should implement Travis CI.
 
-** What went well **
-*Pause button working
-*Fixed loosing life on clicking 'Play Again' bug
-*Merged sound + graphics branches
+**What went well**
+
+* Pause button working
+* Fixed loosing life on clicking 'Play Again' bug
+* Merged sound + graphics branches
 
 **In progress**
-*Working on sound bug
-*Working on implementing Travis CI + looking at other forms of CI\
+
+* Working on sound bug
+* Working on implementing Travis CI + looking at other forms of CI
 
 **Look into**
-*Why original version of pause button didnt work
+
+* Why original version of pause button didnt work
 
 
 
