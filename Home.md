@@ -189,36 +189,6 @@ Todo today:
 
 
 ---
-#### Useful links + problem solutions
-
-### How to ... :
-
-<br>**pause the game in case of game over**<br>
-
-https://docs.unity3d.com/ScriptReference/Time-timeScale.html
-
-
-<br>**Fix frozen time bug (Malfunctioning Invoke or Coroutine)**<br>
-
-1. Tightening the loop. Featured tested each line of the script to ensure I knew the behaviour and concluded exactly which line was not behaving as intended:
-```c#
-  Invoke("CreateMole", 2f);
-```
-2. The official docs confirmed that this method had been written correctly, so there had to be another reason that is was not working.
-
-3. The cause was that time was not flowing due to code in another script and so the delay 2 seconds never concluded. More useful details as to why can be found in this thread:
-<br>https://answers.unity.com/questions/827164/invoke-not-working-from-start.html
-
-
-<br>**Handle overlapping colliders**<br>
-
-Sprite layers and order have no effect on the physical presence of an object!
-<br>https://answers.unity.com/questions/598492/how-do-you-set-an-order-for-2d-colliders-that-over.html
-
-```c#
-
-
-```
 
 ## <a name="week2Monday">Week 2 - Monday</a> 
 
@@ -270,6 +240,38 @@ Discussed the day and how/if we should implement Travis CI.
 
 ## <a name="week2Tuesday">Week 2 - Tuesday</a> 
 
+---
+
+#### Useful links + problem solutions
+
+### How to ... :
+
+<br>**pause the game in case of game over**<br>
+
+https://docs.unity3d.com/ScriptReference/Time-timeScale.html
+
+
+<br>**Fix frozen time bug (Malfunctioning Invoke or Coroutine)**<br>
+
+1. Tightening the loop. Featured tested each line of the script to ensure I knew the behaviour and concluded exactly which line was not behaving as intended:
+```c#
+  Invoke("CreateMole", 2f);
+```
+2. The official docs confirmed that this method had been written correctly, so there had to be another reason that is was not working.
+
+3. The cause was that time was not flowing due to code in another script and so the delay 2 seconds never concluded. More useful details as to why can be found in this thread:
+<br>https://answers.unity.com/questions/827164/invoke-not-working-from-start.html
+
+
+<br>**Handle overlapping colliders**<br>
+
+Sprite layers and order have no effect on the physical presence of an object!
+<br>https://answers.unity.com/questions/598492/how-do-you-set-an-order-for-2d-colliders-that-over.html
+
+```c#
+
+
+```
 
 
 
